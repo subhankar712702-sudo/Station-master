@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Station Master</string>
+    <string name="cd_main_menu_hero">Indian Railways station twilight view</string>
+    <string name="cd_control_room_bg">Station Master control room desk overlooking platforms</string>
+    <string name="cd_station_exterior">Small Indian railway station exterior</string>
+    <string name="cd_training_desk">Station Master study desk and diary</string>
+    <string name="cd_crest">Station Master signal crest</string>
+</resources>

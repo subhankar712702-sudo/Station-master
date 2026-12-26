@@ -1,0 +1,6 @@
+{
+  "name": "Station Master",
+  "description": "Offline Indian Railway Station Master simulation game featuring an interactive control room, train timetable, electronic interlocking, public announcements in English/Bengali/Hindi, registers, and emergency drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
