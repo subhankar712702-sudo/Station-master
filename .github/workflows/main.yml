@@ -42,10 +42,10 @@ jobs:
 
           yes | "$SDKMANAGER" --licenses || true
 
-          "$SDKMANAGER" \
-  "platform-tools" \
-  "platforms;android-36" \
-  "build-tools;36.0.0"
+          "$SDKMANAGER" "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+          
+      
+          
             
 
       - name: Make Gradle executable
